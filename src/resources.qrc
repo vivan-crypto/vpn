@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RCC>
+    <qresource prefix="/">
+        <file>icons/app.png</file>
+        <file>icons/proxy.png</file>
+        <file>icons/vpn.png</file>
+        <file>icons/tunnel.png</file>
+        <file>icons/group.png</file>
+    </qresource>
+</RCC>

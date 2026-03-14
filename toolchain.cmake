@@ -1,0 +1,8 @@
+set(CMAKE_SYSTEM_NAME Windows)
+set(CMAKE_C_COMPILER /workspaces/mxe/usr/bin/x86_64-w64-mingw32.static-gcc)
+set(CMAKE_CXX_COMPILER /workspaces/mxe/usr/bin/x86_64-w64-mingw32.static-g++)
+set(CMAKE_RC_COMPILER /workspaces/mxe/usr/bin/x86_64-w64-mingw32.static-windres)
+set(CMAKE_FIND_ROOT_PATH /workspaces/mxe/usr/x86_64-w64-mingw32.static)
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)

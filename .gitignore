@@ -1,0 +1,43 @@
+# Build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.dll
+*.o
+*.a
+
+# Qt/CMake
+.qmake.stash
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.pro.user*
+*.qbs.user*
+.vscode/
+.idea/
+
+# IDE
+.DS_Store
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# Application data
+%APPDATA%/VPNBypass/
+**/sing-box/**
+**/goodbyedpi/**
+*.log
+*.db
+
+# OS
+Thumbs.db
+.directory
+
+# Development
+*.swp
+*.swo
+*~
+.env
